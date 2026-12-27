@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MCU watch list</title>
-<meta name="claude:search" content="A page of watch lists, with a dropdown when there is more than one. It opens on a checklist of the Marvel Cinematic Universe, the Defenders Saga and the X-Men films in release order. Tick off what you have watched, count episodes, skip titles, and see what to watch next at the top. Yellow comic-print band with halftone dots above a list grouped by phase or by year. Also a watch tracker or marathon guide.">
-<meta name="description" content="Tick off the MCU, the Defenders Saga and the X-Men films in release order and see what to watch next.">
+<title>Watch list</title>
+<meta name="claude:search" content="A page of watch lists, with a dropdown when there is more than one. Each one is a checklist of films and series in release order. Tick off what you have watched, count episodes, skip titles, and see what to watch next at the top. Yellow comic-print band with halftone dots above a list grouped by phase or by year. Also a watch tracker or marathon guide.">
+<meta name="description" content="Tick off films and series in release order and see what to watch next.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffd426'/%3E%3Cpath d='M8 17l6 6 11-14' fill='none' stroke='%23c8102e' stroke-width='5'/%3E%3C/svg%3E">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#17131c);--ink:light-dark(#1b1420,#f6f1ea);--soft:light-dark(#62596a,#b9aebf);--line:light-dark(#ddd6e0,#3a3342);--red:light-dark(#c8102e,#ff7a86);--sun:#ffd426;--dark:#1b1420}
@@ -35,7 +35,7 @@ header h1{font-size:24px}
 </style>
 <header><div class="in">
 <div id="pickrow" hidden><label for="pick">List</label><select id="pick"></select></div>
-<h1 id="title">MCU watch list, in release order</h1>
+<h1 id="title">Watch list</h1>
 <section id="panel" aria-live="polite"><p id="nl">One moment</p><h2 id="nt">Loading the list</h2><p id="nm"></p><div id="acts"></div></section>
 <p id="count"></p><div id="track"><div id="fill"></div></div>
 </div></header>
@@ -81,7 +81,8 @@ footer h2{font-size:30px}footer p{max-width:66ch;margin:8px 0 14px}
 <p><small id="note" style="font-size:14px"></small></p></div></footer>
 <script>
 {
-// The lists live in the lists folder, and lists/lists.json names them. Nothing here needs editing to change titles.
+// The lists live in the lists folder, and lists/lists.json names them. Its "default" is the id of the list
+// that opens when the address has no #id; without one, the first list opens. Nothing here needs editing to change titles.
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 let lists=[],cur='',mem={},turn=0,ready=false,D=[],filters=[],phases=[],s={w:{},f:{},v:'phase'},past=[];
 // s.w[id] = episodes watched, or -1 for skipped. s.f[filter] = on or off.
@@ -151,7 +152,7 @@ $('load').onclick=()=>{try{
   catch{$('msg').textContent='That code didn’t work. Copy the whole code, starting with WL-.'}};
 const hot=window.claude?.hot;
 hot?.snapshot?.(()=>ready?{cur,s,past,code:$('code').value}:null);
-const fail=(t,head,list)=>{$('nl').textContent=$('nm').textContent=$('acts').innerHTML=$('count').textContent='';$('fill').style.width=0;$('nt').textContent=t;problem(head,list)};
+const fail=(t,head,list)=>{$('title').textContent=document.title='Watch list';$('note').textContent='';$('nl').textContent=$('nm').textContent=$('acts').innerHTML=$('count').textContent='';$('fill').style.width=0;$('nt').textContent=t;problem(head,list)};
 // Returns the parsed file, or null after showing what went wrong.
 const grab=async(file,mine)=>{let t;
   try{const r=await fetch(file,{cache:'no-cache'});if(!r.ok)throw 0;t=await r.text()}
@@ -164,20 +165,18 @@ const open=async(id,d)=>{
   const j=await grab('lists/'+l.file,mine);if(mine!==turn||!j)return;
   try{read(j)}catch(e){fail('The list has a mistake','lists/'+l.file+' isn’t set up like the other lists.',[e.message]);return}
   s=clean(d?.s||stored(id));past=Array.isArray(d?.past)?d.past:[];
-  try{localStorage.setItem('watchlist-last',id)}catch{}
   $('ui').hidden=false;ready=true;save();draw()};
 const fromHash=()=>{let h='';try{h=decodeURIComponent(location.hash.slice(1))}catch{}return lists.some(l=>l.id===h)?h:''};
 $('pick').onchange=()=>{const id=$('pick').value;if(location.hash.slice(1)!==id)history.replaceState(null,'','#'+id);open(id)};
 addEventListener('hashchange',()=>{const id=fromHash();if(id&&id!==cur)open(id)});
 const start=async d=>{
   const j=await grab('lists/lists.json',turn);if(!j)return;
-  lists=(Array.isArray(j)?j:[]).filter(l=>l?.id&&l.file).map(l=>({id:String(l.id),file:String(l.file),name:String(l.name||l.id)}));
+  lists=(Array.isArray(j.lists)?j.lists:[]).filter(l=>l?.id&&l.file).map(l=>({id:String(l.id),file:String(l.file),name:String(l.name||l.id)}));
   if(!lists.length){fail('No lists yet','lists/lists.json needs at least one line with an id, a name and a file.');return}
   $('pick').innerHTML=lists.map(l=>`<option value="${esc(l.id)}">${esc(l.name)}</option>`).join('');
   $('pickrow').hidden=lists.length<2;
   if(d?.code)$('code').value=d.code;
-  let last='';try{last=localStorage.getItem('watchlist-last')}catch{}
-  const has=i=>lists.some(l=>l.id===i),id=has(d?.cur)?d.cur:fromHash()||(has(last)?last:lists[0].id);
+  const has=i=>lists.some(l=>l.id===i),id=has(d?.cur)?d.cur:fromHash()||(has(String(j.default))?String(j.default):lists[0].id);
   open(id,id===d?.cur?d:null)};
 hot?.ready?hot.ready(start):start(hot?.data);
 }
