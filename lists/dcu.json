@@ -1,0 +1,41 @@
+{
+  "title": "DCU and DCEU",
+  "note": "Updated: 27 December 2026",
+  "filters": [
+    { "id": "film", "name": "DCU films", "on": true },
+    { "id": "series", "name": "DCU series", "on": true },
+    { "id": "anim", "name": "DCU animated", "on": true },
+    { "id": "dceu", "name": "DCEU (old universe)", "on": true }
+  ],
+  "phases": [
+    { "id": "1", "name": "DCU Chapter One: Gods and Monsters" },
+    { "id": "dceu", "name": "DCEU (2013-2023)" }
+  ],
+  "titles": [
+    { "name": "Creature Commandos, season 1", "release": "2024-12-05", "filter": "anim", "phase": "1", "type": "Animated", "episodes": 7, "id": "commandos1" },
+    { "name": "Superman", "release": "2025-07-11", "filter": "film", "phase": "1", "type": "Film", "id": "superman" },
+    { "name": "Peacemaker, season 2", "release": "2025-08-21", "filter": "series", "phase": "1", "type": "Series", "episodes": 8, "id": "peacemaker2" },
+    { "name": "Supergirl", "release": "2026-06-26", "filter": "film", "phase": "1", "type": "Film", "id": "supergirl" },
+    { "name": "Lanterns, season 1", "release": "2026-08-16", "filter": "series", "phase": "1", "type": "Series", "episodes": 8, "id": "lanterns1" },
+    { "name": "Clayface", "release": "2026-10-23", "filter": "film", "phase": "1", "type": "Film", "id": "clayface" },
+    { "name": "Man of Tomorrow", "release": "2027-07-09", "filter": "film", "phase": "1", "type": "Film", "id": "manoftomorrow" },
+
+    { "name": "Man of Steel", "release": "2013-06-14", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "manofsteel" },
+    { "name": "Batman v Superman: Dawn of Justice", "release": "2016-03-25", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "bvs" },
+    { "name": "Suicide Squad", "release": "2016-08-05", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "suicidesquad2016" },
+    { "name": "Wonder Woman", "release": "2017-06-02", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "ww1" },
+    { "name": "Justice League", "release": "2017-11-17", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "justiceleague" },
+    { "name": "Aquaman", "release": "2018-12-21", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "aquaman1" },
+    { "name": "Shazam!", "release": "2019-04-05", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "shazam1" },
+    { "name": "Birds of Prey", "release": "2020-02-07", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "birdsofprey" },
+    { "name": "Wonder Woman 1984", "release": "2020-12-25", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "ww84" },
+    { "name": "Zack Snyder's Justice League", "release": "2021-03-18", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "snydercut" },
+    { "name": "The Suicide Squad", "release": "2021-08-05", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "suicidesquad2021" },
+    { "name": "Peacemaker, season 1", "release": "2022-01-13", "filter": "dceu", "phase": "dceu", "type": "Series", "episodes": 8, "id": "peacemaker1" },
+    { "name": "Black Adam", "release": "2022-10-21", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "blackadam" },
+    { "name": "Shazam! Fury of the Gods", "release": "2023-03-17", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "shazam2" },
+    { "name": "The Flash", "release": "2023-06-16", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "theflash" },
+    { "name": "Blue Beetle", "release": "2023-08-18", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "bluebeetle" },
+    { "name": "Aquaman and the Lost Kingdom", "release": "2023-12-22", "filter": "dceu", "phase": "dceu", "type": "Film", "id": "aquaman2" }
+  ]
+}

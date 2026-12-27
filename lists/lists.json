@@ -2,8 +2,10 @@
   "default": "mcu",
   "lists": [
     {"id": "mcu", "name": "Marvel (MCU)", "file": "mcu.json"},
+    {"id": "dcu", "name": "DC (DCU/DCEU)", "file": "dcu.json"},
     {"id": "starwars", "name": "Star Wars", "file": "starwars.json"},
     {"id": "jurassicpark", "name": "Jurassic Park", "file": "jurassicpark.json"},
+    {"id": "alienpredator", "name": "Alien and Predator", "file": "alienpredator.json"},
     {"id": "monsterverse", "name": "Monsterverse", "file": "monsterverse.json"}
   ]
 }

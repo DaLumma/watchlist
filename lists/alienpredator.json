@@ -1,0 +1,35 @@
+{
+  "title": "Alien and Predator",
+  "note": "Updated: 27 December 2026",
+  "filters": [
+    { "id": "alien", "name": "Alien", "on": true },
+    { "id": "predator", "name": "Predator", "on": true },
+    { "id": "avp", "name": "Alien vs. Predator", "on": true }
+  ],
+  "phases": [
+    { "id": "alien", "name": "Alien" },
+    { "id": "predator", "name": "Predator" },
+    { "id": "avp", "name": "Alien vs. Predator" }
+  ],
+  "titles": [
+    { "name": "Alien", "release": "1979-05-25", "filter": "alien", "phase": "alien", "type": "Film", "id": "alien1" },
+    { "name": "Aliens", "release": "1986-07-18", "filter": "alien", "phase": "alien", "type": "Film", "id": "alien2" },
+    { "name": "Alien 3", "release": "1992-05-22", "filter": "alien", "phase": "alien", "type": "Film", "id": "alien3" },
+    { "name": "Alien Resurrection", "release": "1997-11-26", "filter": "alien", "phase": "alien", "type": "Film", "id": "alien4" },
+    { "name": "Prometheus", "release": "2012-06-08", "filter": "alien", "phase": "alien", "type": "Film", "id": "prometheus" },
+    { "name": "Alien: Covenant", "release": "2017-05-19", "filter": "alien", "phase": "alien", "type": "Film", "id": "covenant" },
+    { "name": "Alien: Romulus", "release": "2024-08-16", "filter": "alien", "phase": "alien", "type": "Film", "id": "romulus" },
+    { "name": "Alien: Earth, season 1", "release": "2025-08-12", "filter": "alien", "phase": "alien", "type": "Series", "episodes": 8, "id": "alienearth1" },
+
+    { "name": "Predator", "release": "1987-06-12", "filter": "predator", "phase": "predator", "type": "Film", "id": "predator1" },
+    { "name": "Predator 2", "release": "1990-11-21", "filter": "predator", "phase": "predator", "type": "Film", "id": "predator2" },
+    { "name": "Predators", "release": "2010-07-09", "filter": "predator", "phase": "predator", "type": "Film", "id": "predators" },
+    { "name": "The Predator", "release": "2018-09-14", "filter": "predator", "phase": "predator", "type": "Film", "id": "thepredator" },
+    { "name": "Prey", "release": "2022-08-05", "filter": "predator", "phase": "predator", "type": "Film", "id": "prey" },
+    { "name": "Predator: Killer of Killers", "release": "2025-06-06", "filter": "predator", "phase": "predator", "type": "Film", "id": "killerofkillers" },
+    { "name": "Predator: Badlands", "release": "2025-11-07", "filter": "predator", "phase": "predator", "type": "Film", "id": "badlands" },
+
+    { "name": "Alien vs. Predator", "release": "2004-08-13", "filter": "avp", "phase": "avp", "type": "Film", "id": "avp1" },
+    { "name": "Aliens vs. Predator: Requiem", "release": "2007-12-25", "filter": "avp", "phase": "avp", "type": "Film", "id": "avp2" }
+  ]
+}
