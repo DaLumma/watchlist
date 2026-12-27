@@ -1,0 +1,63 @@
+{
+  "title": "Star Wars",
+  "note": "Updated: 27 December 2026",
+  "filters": [
+    { "id": "film", "name": "Films", "on": true },
+    { "id": "live", "name": "Live-action series", "on": true },
+    { "id": "animated", "name": "Animated series", "on": true }
+  ],
+  "phases": [
+    { "id": "1", "name": "Original trilogy (1977-1983)" },
+    { "id": "2", "name": "Prequels and The Clone Wars (1999-2012)" },
+    { "id": "3", "name": "Disney era (2014 onwards)" }
+  ],
+  "titles": [
+    { "name": "Episode IV: A New Hope", "release": "1977-05-25", "filter": "film", "phase": "1", "type": "Film", "id": "sw4" },
+    { "name": "Episode V: The Empire Strikes Back", "release": "1980-05-21", "filter": "film", "phase": "1", "type": "Film", "id": "sw5" },
+    { "name": "Episode VI: Return of the Jedi", "release": "1983-05-25", "filter": "film", "phase": "1", "type": "Film", "id": "sw6" },
+
+    { "name": "Episode I: The Phantom Menace", "release": "1999-05-19", "filter": "film", "phase": "2", "type": "Film", "id": "sw1" },
+    { "name": "Episode II: Attack of the Clones", "release": "2002-05-16", "filter": "film", "phase": "2", "type": "Film", "id": "sw2" },
+    { "name": "Episode III: Revenge of the Sith", "release": "2005-05-19", "filter": "film", "phase": "2", "type": "Film", "id": "sw3" },
+    { "name": "The Clone Wars (film)", "release": "2008-08-15", "filter": "film", "phase": "2", "type": "Film", "id": "tcwfilm" },
+    { "name": "The Clone Wars, season 1", "release": "2008-10-03", "filter": "animated", "phase": "2", "type": "Series", "episodes": 22, "id": "tcw1" },
+    { "name": "The Clone Wars, season 2", "release": "2009-10-02", "filter": "animated", "phase": "2", "type": "Series", "episodes": 22, "id": "tcw2" },
+    { "name": "The Clone Wars, season 3", "release": "2010-09-17", "filter": "animated", "phase": "2", "type": "Series", "episodes": 22, "id": "tcw3" },
+    { "name": "The Clone Wars, season 4", "release": "2011-09-16", "filter": "animated", "phase": "2", "type": "Series", "episodes": 22, "id": "tcw4" },
+    { "name": "The Clone Wars, season 5", "release": "2012-09-29", "filter": "animated", "phase": "2", "type": "Series", "episodes": 20, "id": "tcw5" },
+
+    { "name": "The Clone Wars, season 6", "release": "2014-03-07", "filter": "animated", "phase": "3", "type": "Series", "episodes": 13, "id": "tcw6" },
+    { "name": "Rebels, season 1", "release": "2014-10-03", "filter": "animated", "phase": "3", "type": "Series", "episodes": 15, "id": "rebels1" },
+    { "name": "Rebels, season 2", "release": "2015-06-20", "filter": "animated", "phase": "3", "type": "Series", "episodes": 22, "id": "rebels2" },
+    { "name": "Episode VII: The Force Awakens", "release": "2015-12-18", "filter": "film", "phase": "3", "type": "Film", "id": "sw7" },
+    { "name": "Rebels, season 3", "release": "2016-09-24", "filter": "animated", "phase": "3", "type": "Series", "episodes": 22, "id": "rebels3" },
+    { "name": "Rogue One", "release": "2016-12-16", "filter": "film", "phase": "3", "type": "Film", "id": "rogueone" },
+    { "name": "Rebels, season 4", "release": "2017-10-16", "filter": "animated", "phase": "3", "type": "Series", "episodes": 16, "id": "rebels4" },
+    { "name": "Episode VIII: The Last Jedi", "release": "2017-12-15", "filter": "film", "phase": "3", "type": "Film", "id": "sw8" },
+    { "name": "Solo", "release": "2018-05-25", "filter": "film", "phase": "3", "type": "Film", "id": "solo" },
+    { "name": "Resistance, season 1", "release": "2018-10-07", "filter": "animated", "phase": "3", "type": "Series", "episodes": 21, "id": "resistance1" },
+    { "name": "Resistance, season 2", "release": "2019-10-06", "filter": "animated", "phase": "3", "type": "Series", "episodes": 19, "id": "resistance2" },
+    { "name": "The Mandalorian, season 1", "release": "2019-11-12", "filter": "live", "phase": "3", "type": "Series", "episodes": 8, "id": "mando1" },
+    { "name": "Episode IX: The Rise of Skywalker", "release": "2019-12-20", "filter": "film", "phase": "3", "type": "Film", "id": "sw9" },
+    { "name": "The Clone Wars, season 7", "release": "2020-02-21", "filter": "animated", "phase": "3", "type": "Series", "episodes": 12, "id": "tcw7" },
+    { "name": "The Mandalorian, season 2", "release": "2020-10-30", "filter": "live", "phase": "3", "type": "Series", "episodes": 8, "id": "mando2" },
+    { "name": "The Bad Batch, season 1", "release": "2021-05-04", "filter": "animated", "phase": "3", "type": "Series", "episodes": 16, "id": "badbatch1" },
+    { "name": "The Book of Boba Fett", "release": "2021-12-29", "filter": "live", "phase": "3", "type": "Series", "episodes": 7, "id": "bobafett" },
+    { "name": "Obi-Wan Kenobi", "release": "2022-05-27", "filter": "live", "phase": "3", "type": "Series", "episodes": 6, "id": "obiwan" },
+    { "name": "Andor, season 1", "release": "2022-09-21", "filter": "live", "phase": "3", "type": "Series", "episodes": 12, "id": "andor1" },
+    { "name": "Tales of the Jedi", "release": "2022-10-26", "filter": "animated", "phase": "3", "type": "Series", "episodes": 6, "id": "talesjedi" },
+    { "name": "The Bad Batch, season 2", "release": "2023-01-04", "filter": "animated", "phase": "3", "type": "Series", "episodes": 16, "id": "badbatch2" },
+    { "name": "The Mandalorian, season 3", "release": "2023-03-01", "filter": "live", "phase": "3", "type": "Series", "episodes": 8, "id": "mando3" },
+    { "name": "Ahsoka, season 1", "release": "2023-08-22", "filter": "live", "phase": "3", "type": "Series", "episodes": 8, "id": "ahsoka1" },
+    { "name": "The Bad Batch, season 3", "release": "2024-02-21", "filter": "animated", "phase": "3", "type": "Series", "episodes": 15, "id": "badbatch3" },
+    { "name": "Tales of the Empire", "release": "2024-05-04", "filter": "animated", "phase": "3", "type": "Series", "episodes": 6, "id": "talesempire" },
+    { "name": "The Acolyte", "release": "2024-06-04", "filter": "live", "phase": "3", "type": "Series", "episodes": 8, "id": "acolyte" },
+    { "name": "Skeleton Crew", "release": "2024-12-02", "filter": "live", "phase": "3", "type": "Series", "episodes": 8, "id": "skeletoncrew" },
+    { "name": "Andor, season 2", "release": "2025-04-22", "filter": "live", "phase": "3", "type": "Series", "episodes": 12, "id": "andor2" },
+    { "name": "Tales of the Underworld", "release": "2025-05-04", "filter": "animated", "phase": "3", "type": "Series", "episodes": 6, "id": "talesunderworld" },
+    { "name": "Maul: Shadow Lord, season 1", "release": "2026-04-06", "filter": "animated", "phase": "3", "type": "Series", "episodes": 10, "id": "maul1" },
+    { "name": "The Mandalorian and Grogu", "release": "2026-05-22", "filter": "film", "phase": "3", "type": "Film", "id": "mandogrogu" },
+    { "name": "Ahsoka, season 2", "release": "2027-01-20", "filter": "live", "phase": "3", "type": "Series", "episodes": 8, "id": "ahsoka2" },
+    { "name": "Starfighter", "release": "2027-05-28", "filter": "film", "phase": "3", "type": "Film", "id": "starfighter" }
+  ]
+}

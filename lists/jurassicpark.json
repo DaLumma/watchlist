@@ -1,0 +1,30 @@
+{
+  "title": "Jurassic Park/World",
+  "note": "Updated: 27 December 2026",
+  "filters": [
+    { "id": "film", "name": "Films", "on": true },
+    { "id": "series", "name": "Series", "on": true }
+  ],
+  "phases": [
+    { "id": "1", "name": "Jurassic Park" },
+    { "id": "2", "name": "Jurassic World" }
+  ],
+  "titles": [
+    { "name": "Jurassic Park", "release": "1993-06-11", "filter": "film", "phase": "1", "type": "Film", "id": "jp1" },
+    { "name": "The Lost World: Jurassic Park", "release": "1997-05-23", "filter": "film", "phase": "1", "type": "Film", "id": "jp2" },
+    { "name": "Jurassic Park III", "release": "2001-07-18", "filter": "film", "phase": "1", "type": "Film", "id": "jp3" },
+    { "name": "Jurassic World", "release": "2015-06-12", "filter": "film", "phase": "2", "type": "Film", "id": "jw1" },
+    { "name": "Jurassic World: Fallen Kingdom", "release": "2018-06-22", "filter": "film", "phase": "2", "type": "Film", "id": "jw2" },
+    { "name": "Camp Cretaceous, season 1", "release": "2020-09-18", "filter": "series", "phase": "2", "type": "Series", "episodes": 8, "id": "camp1" },
+    { "name": "Camp Cretaceous, season 2", "release": "2021-01-22", "filter": "series", "phase": "2", "type": "Series", "episodes": 8, "id": "camp2" },
+    { "name": "Camp Cretaceous, season 3", "release": "2021-05-21", "filter": "series", "phase": "2", "type": "Series", "episodes": 10, "id": "camp3" },
+    { "name": "Camp Cretaceous, season 4", "release": "2021-12-03", "filter": "series", "phase": "2", "type": "Series", "episodes": 11, "id": "camp4" },
+    { "name": "Jurassic World Dominion", "release": "2022-06-10", "filter": "film", "phase": "2", "type": "Film", "id": "jw3" },
+    { "name": "Camp Cretaceous, season 5", "release": "2022-07-21", "filter": "series", "phase": "2", "type": "Series", "episodes": 12, "id": "camp5" },
+    { "name": "Chaos Theory, season 1", "release": "2024-05-24", "filter": "series", "phase": "2", "type": "Series", "episodes": 10, "id": "chaos1" },
+    { "name": "Chaos Theory, season 2", "release": "2024-10-17", "filter": "series", "phase": "2", "type": "Series", "episodes": 10, "id": "chaos2" },
+    { "name": "Chaos Theory, season 3", "release": "2025-04-03", "filter": "series", "phase": "2", "type": "Series", "episodes": 10, "id": "chaos3" },
+    { "name": "Jurassic World Rebirth", "release": "2025-07-02", "filter": "film", "phase": "2", "type": "Film", "id": "jw4" },
+    { "name": "Chaos Theory, season 4", "release": "2025-11-20", "filter": "series", "phase": "2", "type": "Series", "episodes": 9, "id": "chaos4" }
+  ]
+}
