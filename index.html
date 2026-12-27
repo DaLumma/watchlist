@@ -82,7 +82,7 @@ footer h2{font-size:30px}footer p{max-width:66ch;margin:8px 0 14px}
 <script>
 {
 // The lists live in the lists folder, and lists/lists.json names them. Its "default" is the id of the list
-// that opens when the address has no #id; without one, the first list opens. Nothing here needs editing to change titles.
+// that opens when the address has no #id and no list was opened before in this browser; without one, the first list opens. Nothing here needs editing to change titles.
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 let lists=[],cur='',mem={},turn=0,ready=false,D=[],filters=[],phases=[],s={w:{},f:{},v:'phase'},past=[];
 // s.w[id] = episodes watched, or -1 for skipped. s.f[filter] = on or off.
@@ -165,6 +165,7 @@ const open=async(id,d)=>{
   const j=await grab('lists/'+l.file,mine);if(mine!==turn||!j)return;
   try{read(j)}catch(e){fail('The list has a mistake','lists/'+l.file+' isn’t set up like the other lists.',[e.message]);return}
   s=clean(d?.s||stored(id));past=Array.isArray(d?.past)?d.past:[];
+  try{localStorage.setItem('watchlist-last',id)}catch{}
   $('ui').hidden=false;ready=true;save();draw()};
 const fromHash=()=>{let h='';try{h=decodeURIComponent(location.hash.slice(1))}catch{}return lists.some(l=>l.id===h)?h:''};
 $('pick').onchange=()=>{const id=$('pick').value;if(location.hash.slice(1)!==id)history.replaceState(null,'','#'+id);open(id)};
@@ -176,7 +177,8 @@ const start=async d=>{
   $('pick').innerHTML=lists.map(l=>`<option value="${esc(l.id)}">${esc(l.name)}</option>`).join('');
   $('pickrow').hidden=lists.length<2;
   if(d?.code)$('code').value=d.code;
-  const has=i=>lists.some(l=>l.id===i),id=has(d?.cur)?d.cur:fromHash()||(has(String(j.default))?String(j.default):lists[0].id);
+  let last='';try{last=localStorage.getItem('watchlist-last')}catch{}
+  const has=i=>lists.some(l=>l.id===i),id=has(d?.cur)?d.cur:fromHash()||[last,String(j.default)].find(has)||lists[0].id;
   open(id,id===d?.cur?d:null)};
 hot?.ready?hot.ready(start):start(hot?.data);
 }
