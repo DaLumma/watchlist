@@ -1,0 +1,19 @@
+{
+  "title": "My new watch list, in release order",
+  "note": "A line of small print for the bottom of the page.",
+
+  "filters": [
+    {"id": "film", "name": "Films", "on": true},
+    {"id": "series", "name": "Series", "on": true}
+  ],
+
+  "phases": [
+    {"id": "1", "name": "First section"},
+    {"id": "2", "name": "Second section"}
+  ],
+
+  "titles": [
+    {"name": "Example film", "release": "2020-05-01", "filter": "film", "phase": "1", "type": "Film", "id": "film1"},
+    {"name": "Example series, season 1", "release": "2021-09-15", "filter": "series", "phase": "2", "type": "Series", "episodes": 8, "id": "series1"}
+  ]
+}
