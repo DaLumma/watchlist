@@ -1,0 +1,22 @@
+{
+  "title": "Monsterverse, in release order",
+  "note": "Updated: 27 December 2026",
+  "filters": [
+    { "id": "film", "name": "Films", "on": true },
+    { "id": "series", "name": "Series", "on": true }
+  ],
+  "phases": [
+    { "id": "1", "name": "Monsterverse" }
+  ],
+  "titles": [
+    { "name": "Godzilla (2014)", "release": "2014-05-16", "filter": "film", "phase": "1", "type": "Film", "id": "godzilla2014" },
+    { "name": "Kong: Skull Island", "release": "2017-03-10", "filter": "film", "phase": "1", "type": "Film", "id": "kongskullisland" },
+    { "name": "Godzilla: King of the Monsters", "release": "2019-05-31", "filter": "film", "phase": "1", "type": "Film", "id": "kotm" },
+    { "name": "Godzilla vs. Kong", "release": "2021-03-24", "filter": "film", "phase": "1", "type": "Film", "id": "gvk" },
+    { "name": "Skull Island, season 1", "release": "2023-06-22", "filter": "series", "phase": "1", "type": "Series", "episodes": 8, "id": "skullisland1" },
+    { "name": "Monarch: Legacy of Monsters, season 1", "release": "2023-11-17", "filter": "series", "phase": "1", "type": "Series", "episodes": 10, "id": "monarch1" },
+    { "name": "Godzilla x Kong: The New Empire", "release": "2024-03-29", "filter": "film", "phase": "1", "type": "Film", "id": "newempire" },
+    { "name": "Monarch: Legacy of Monsters, season 2", "release": "2026-02-27", "filter": "series", "phase": "1", "type": "Series", "episodes": 10, "id": "monarch2" },
+    { "name": "Godzilla x Kong: Supernova", "release": "2027-03-26", "filter": "film", "phase": "1", "type": "Film", "id": "supernova" }
+  ]
+}

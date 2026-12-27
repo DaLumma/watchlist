@@ -1,6 +1,7 @@
 {
   "default": "mcu",
   "lists": [
-    {"id": "mcu", "name": "Marvel (MCU)", "file": "mcu.json"}
+    {"id": "mcu", "name": "Marvel (MCU)", "file": "mcu.json"},
+    {"id": "monsterverse", "name": "Monsterverse", "file": "monsterverse.json"}
   ]
 }
